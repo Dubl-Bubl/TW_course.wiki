@@ -15,3 +15,7 @@ Body of the document
 
 |Header 1|Header 2|Header 3|
 ---|---|---
+
+## Add Image
+
+![test image with world map](https://github.com/Dubl-Bubl/TW_course/blob/main/Picture1.png)
