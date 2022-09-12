@@ -1,9 +1,9 @@
 # Table of Contents
 1. [Title of my document](#title-of-my-document)
-1.1. [Subtitle](##subtitle)
-1.2. [Table syntax](##table-syntax)
-1.3. [Add Image](##add-image)
-1.4. [Create a Link / Mail Link](##Create-a-Link/Mail-Link)
+1.1. [Subtitle](#subtitle)
+1.2. [Table syntax](#table-syntax)
+1.3. [Add Image](#add-image)
+1.4. [Create a Link / Mail Link](#Create-a-Link/Mail-Link)
 
 
 # _Title of my document_
